@@ -1,0 +1,25 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "seed": 42,
+  "window_seconds": 900,
+  "step_seconds": 5,
+  "max_age_seconds": 30,
+  "validation_gap_minutes": 75,
+  "input_windows": 4,
+  "forecast_horizon_minutes": 15,
+  "stale_sensitivity": [
+    15,
+    30,
+    60
+  ],
+  "input_terminal_dropout_minutes": [
+    0,
+    1,
+    3,
+    5
+  ]
+}

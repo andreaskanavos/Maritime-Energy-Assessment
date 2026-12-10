@@ -1,0 +1,7 @@
+data/raw/
+__pycache__/
+*.pyc
+.venv/
+run.log
+results/holdout_predictions.csv.gz
+figures/predicted_vs_observed.*
